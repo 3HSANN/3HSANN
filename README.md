@@ -37,6 +37,9 @@
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 ![Google Colab](https://img.shields.io/badge/Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)
 
+**Hardware**
+![Arduino - Uno Q](https://shields.io)](https://www.arduino.cc/)
+
 ### 🚀 Featured projects
 
 | Project | Description | Result |
