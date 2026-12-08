@@ -38,7 +38,7 @@
 ![Google Colab](https://img.shields.io/badge/Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)
 
 **Hardware**
-![Arduino - Uno Q](https://shields.io)](https://www.arduino.cc/)
+![Arduino](https://shields.io)
 
 ### 🚀 Featured projects
 
