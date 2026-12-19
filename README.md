@@ -12,7 +12,8 @@ Most of what I build starts as something I needed myself, usually the night befo
 <p>
   <a href="https://www.linkedin.com/in/ehsan-fijhas-476a3a297/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="mailto:ehsanfijuhas@gmail.com">Email</a> &nbsp;·&nbsp;
-  <a href="https://3hsann.github.io/elvisim/">ELVISim</a>
+  <a href="https://3hsann.github.io/elvisim/">ELVISim</a> &nbsp;·&nbsp;
+  Sharjah, UAE
 </p>
 
 <br>
@@ -69,6 +70,3 @@ Most of what I build starts as something I needed myself, usually the night befo
   <img alt="Toolbox — Languages: Python, C++, HTML/CSS/JS. Machine learning: PyTorch, scikit-learn, NumPy, Pandas, Matplotlib. Hardware: Arduino UNO Q, NI ELVIS II+, digital design, FPGA. Systems: Proxmox, Ollama, Git, Jupyter, Colab, Linux." src="assets/cards/toolbox-light.svg" width="100%">
 </picture>
 
-<br>
-
-<p align="right"><sub>Sharjah, UAE</sub></p>
