@@ -33,6 +33,8 @@ Most of what I build starts as something I needed myself, usually the night befo
   <img alt="ELVISim — a 3D NI ELVIS II+ lab bench in the browser. Open the live demo." src="assets/cards/elvisim-light.svg" width="100%">
 </picture></a>
 
+<p align="right"><a href="https://3hsann.github.io/elvisim/"><b>▶ Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/3HSANN/elvisim">Source</a></p>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/cards/falcongate-dark.svg">
   <img alt="FalconGate — edge AI gateway for aviation ground operations. Most Technical, INSPIRE '26." src="assets/cards/falcongate-light.svg" width="49.5%">
@@ -56,7 +58,7 @@ Most of what I build starts as something I needed myself, usually the night befo
   <img alt="Deep learning notebooks: transfer learning 95% test accuracy, Fashion-MNIST about 90%, monkey species CNN about 76%." src="assets/cards/notebooks-light.svg" width="100%">
 </picture>
 
-<sub>Notebooks: [transfer learning](https://github.com/3HSANN/Implementing-Transfer-Learning-for-Animal-Classification) · [fashion-mnist](https://github.com/3HSANN/FASHION-MNIST-CLASSIFICATION) · [monkey species](https://github.com/3HSANN/10_Monkeys_Species_Dataset_Classification_CNN) · [elvisim source](https://github.com/3HSANN/elvisim)</sub>
+<sub>Notebooks: [transfer learning](https://github.com/3HSANN/Implementing-Transfer-Learning-for-Animal-Classification) · [fashion-mnist](https://github.com/3HSANN/FASHION-MNIST-CLASSIFICATION) · [monkey species](https://github.com/3HSANN/10_Monkeys_Species_Dataset_Classification_CNN)</sub>
 
 <br>
 
