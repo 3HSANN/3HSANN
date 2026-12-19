@@ -28,12 +28,14 @@ Most of what I build starts as something I needed myself, usually the night befo
 
 ### Work
 
-<a href="https://3hsann.github.io/elvisim/"><picture>
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/cards/elvisim-dark.svg">
-  <img alt="ELVISim — a 3D NI ELVIS II+ lab bench in the browser. Open the live demo." src="assets/cards/elvisim-light.svg" width="100%">
-</picture></a>
+  <img alt="ELVISim — a 3D NI ELVIS II+ lab bench in the browser." src="assets/cards/elvisim-light.svg" width="100%">
+</picture>
 
-<p align="right"><a href="https://3hsann.github.io/elvisim/"><b>▶ Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/3HSANN/elvisim">Source</a></p>
+<a href="https://3hsann.github.io/elvisim/"><b>▶ Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/3HSANN/elvisim">Source</a>
+
+<br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/cards/falcongate-dark.svg">
