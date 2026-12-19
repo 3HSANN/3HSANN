@@ -1,0 +1,46 @@
+# Writes ELVISim's GoatCounter visit count into the profile cards once a day.
+# Uses the same public counter the simulator itself shows (TOTAL for the 3hsannn site).
+name: Update ELVISim visits
+
+on:
+  schedule:
+    - cron: "17 3 * * *" # 07:17 in Dubai
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: visits
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch count
+        id: count
+        run: |
+          count=$(curl -fsS https://3hsannn.goatcounter.com/counter/TOTAL.json | jq -r '.count' | tr -d ' ')
+          # GoatCounter formats numbers with separators; keep only digits, then re-add commas.
+          digits=$(echo "$count" | tr -cd '0-9')
+          if [ -z "$digits" ]; then echo "No count returned"; exit 1; fi
+          pretty=$(printf "%'d" "$digits" 2>/dev/null || echo "$digits")
+          [ "$pretty" = "$digits" ] && pretty=$(echo "$digits" | sed ':a;s/\B[0-9]\{3\}\>/,&/;ta')
+          echo "value=$pretty" >> "$GITHUB_OUTPUT"
+
+      - name: Write into cards
+        run: |
+          for f in assets/cards/elvisim-light.svg assets/cards/elvisim-dark.svg; do
+            sed -i -E 's|<tspan id="visits">[^<]*</tspan>|<tspan id="visits">${{ steps.count.outputs.value }}</tspan>|' "$f"
+          done
+
+      - name: Commit if changed
+        run: |
+          if git diff --quiet; then echo "No change"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "ELVISim visits: ${{ steps.count.outputs.value }}"
+          git push
